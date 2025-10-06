@@ -4,7 +4,7 @@ function Layout({ children }) {
   return (
     <>
       <header className="header">
-        <h2>Botostart CRM</h2>
+        <h2> CRM</h2>
         <Link href="/add-customer">Add Customer</Link>
       </header>
       <div className="main">{children}</div>
@@ -12,7 +12,7 @@ function Layout({ children }) {
         <a href="https://botostart.ir" target="_blank" rel="noreferrer">
           Botostart
         </a>{" "}
-        Next.js course | CRM Project &copy;
+        Next.js | CRM Project &copy;
       </footer>
     </>
   );

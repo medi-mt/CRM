@@ -1,8 +1,14 @@
 import React from 'react'
-
-function Form() {
+import FormInput from "../module/FormInput"
+import ItemList from './ItemList'
+function Form({ form, setForm }) {
     return (
-        <div>Form</div>
+        <div>
+            <FormInput
+                type="text"
+            />
+            <ItemList form={form} setForm={setForm} />
+        </div>
     )
 }
 
